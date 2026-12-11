@@ -1,4 +1,4 @@
-# Astrovector
+# astrovector
 A demo satellite tracking desktop application
 
 ### Inspiration and Motivations
