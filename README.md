@@ -1,4 +1,5 @@
-# Documenting my first project
+# Astrovector
+A demo satellite tracking desktop application
 
 ### Inspiration and Motivations
 Since I wanted to actually build something in C++, I thought, why not a satellite tracker? that's pretty cool, and it connects to my interest in space and astronomy.
